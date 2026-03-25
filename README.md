@@ -2,8 +2,8 @@
 This is a string library/class that contains 50 functions which perform 23 different functionalities to manipulate strings in `Cpp`.
 
 # Purpose
-The purpose of this project is mainly to practice OOP.
-The project is related to [ProgrammingAdvices Roadmap](https://programmingadvices.com/p/roadmap) - Course 10 - Project Number 01.
+The purpose of this project is mainly to practice OOP.  
+The project is related to [ProgrammingAdvices Roadmap](https://programmingadvices.com/p/roadmap) - Course 10 - Project Number 01.  
 Feel free to check my notes/projects about this course [Course 10](https://github.com/YasinHamad/Programming_Basics/tree/main/course_10), and other courses [Programming Basics](https://github.com/YasinHamad/Programming_Basics).
 
 # Table of Content
@@ -49,16 +49,16 @@ enum enLetterType { LowerLetter, CapitalLetter, All };
 
 # Functionalities
 ## Functionality #1
-`static vector<char> FirstLetterOfEachWord(string source);`
-`vector<char> FirstLetterOfEachWord();`
+`static vector<char> FirstLetterOfEachWord(string source);`  
+`vector<char> FirstLetterOfEachWord();`  
 
-<u>Inputs :</u>
+<u>Inputs :</u>  
 `string source` : the string we want to manipulate.
  
-<u>Outputs :</u>
+<u>Outputs :</u>  
 `vector<char>` : a vector contains the chars.
 
-<u>Explanation :</u>
+<u>Explanation :</u>  
 These functions return the first letter of each word of a string.
 
 <u>Example of Usage :</u>
@@ -92,17 +92,17 @@ void PrintVector(vector<char> _vec) {
 ```
 
 ## Functionality #2
-`static void UpperFirstLetterOfEachWordByRef(string& source);`
-`static string UpperFirstLetterOfEachWord(string source);`
-`void UpperFirstLetterOfEachWord();`
+`static void UpperFirstLetterOfEachWordByRef(string& source);`  
+`static string UpperFirstLetterOfEachWord(string source);`  
+`void UpperFirstLetterOfEachWord();`  
 
-<u>Inputs :</u>
+<u>Inputs :</u>  
 `string& source` or `string source` : the string we want to manipulate, by reference or by value.
  
-<u>Outputs :</u>
+<u>Outputs :</u>  
 `string` : the by value function returns the new string, the by reference function edits the same string.
 
-<u>Explanation :</u>
+<u>Explanation :</u>  
 These functions convert the first letter of each word in the string to upper case letter.
 
 <u>Example of Usage :</u>
@@ -126,17 +126,17 @@ This Is Sentence Number 3.
 ```
 
 ## Functionality #3
-`static void LowerFirstLetterOfEachWordByRef(string& source);`
-`static string LowerFirstLetterOfEachWord(string source);`
+`static void LowerFirstLetterOfEachWordByRef(string& source);`  
+`static string LowerFirstLetterOfEachWord(string source);`  
 `void LowerFirstLetterOfEachWord();`
 
-<u>Inputs :</u>
+<u>Inputs :</u>  
 `string& source` or `string source` : the string we want to manipulate, by reference or by value.
  
-<u>Outputs :</u>
+<u>Outputs :</u>  
 `string` : the by value function returns the new string, the by reference function edits the same string.
 
-<u>Explanation :</u>
+<u>Explanation :</u>  
 These functions convert the first letter of each word in the string to lower case letter.
 
 <u>Example of Usage :</u>
@@ -160,17 +160,17 @@ this is sentence number 3.
 ```
 
 ## Functionality #4
-`static void LowerStringByRef(string& source);`
-`static string LowerString(string source);`
+`static void LowerStringByRef(string& source);`  
+`static string LowerString(string source);`  
 `void LowerString();`
 
-<u>Inputs :</u>
+<u>Inputs :</u>  
 `string& source` or `string source` : the string we want to manipulate, by reference or by value.
  
-<u>Outputs :</u>
+<u>Outputs :</u>  
 `string` : the by value function returns the new string, the by reference function edits the same string.
 
-<u>Explanation :</u>
+<u>Explanation :</u>  
 These functions convert all letters in a string to lower case letters.
 
 <u>Example of Usage :</u>
@@ -194,17 +194,17 @@ this is sentence number 3.
 ```
 
 ## Functionality #5
-`static void UpperStringByRef(string& source);`
-`static string UpperString(string source);`
-`void UpperString();`
+`static void UpperStringByRef(string& source);`  
+`static string UpperString(string source);`  
+`void UpperString();`  
 
-<u>Inputs :</u>
+<u>Inputs :</u>  
 `string& source` or `string source` : the string we want to manipulate, by reference or by value.
  
-<u>Outputs :</u>
+<u>Outputs :</u>  
 `string` : the by value function returns the new string, the by reference function edits the same string.
 
-<u>Explanation :</u>
+<u>Explanation :</u>  
 These functions convert all letters in a string to upper case letters.
 
 <u>Example of Usage :</u>
@@ -228,18 +228,18 @@ THIS IS SENTENCE NUMBER 3.
 ```
 
 ## Functionality #6
-`static void InvertCharByRef(char& c);`
+`static void InvertCharByRef(char& c);`  
 `static char InvertChar(char c);`
 
-<u>Inputs :</u>
+<u>Inputs :</u>  
 `char& c` or `char c` : the char we want to manipulate, by reference or by value.
 
-<u>Outputs :</u>
+<u>Outputs :</u>  
 `char` : the by value function returns the new string, the by reference function edits the same string.
 
-<u>Explanation :</u>
-These functions convert a char to its opposite case.
-If `a` to `A`.
+<u>Explanation :</u>  
+These functions convert a char to its opposite case.  
+If `a` to `A`.  
 If `A` to `a`.
 
 <u>Example of Usage :</u>
@@ -259,18 +259,18 @@ b
 ```
 
 ## Functionality #7
-`static void InvertStringCharsByRef(string& source);`
-`static string InvertStringChars(string source);`
+`static void InvertStringCharsByRef(string& source);`  
+`static string InvertStringChars(string source);`  
 `void InvertStringChars();`
 
-<u>Inputs :</u>
+<u>Inputs :</u>  
 `string& source` or `string source` : the string we want to manipulate, by reference or by value.
  
-<u>Outputs :</u>
+<u>Outputs :</u>  
 `string` : the by value function returns the new string, the by reference function edits the same string.
 
-<u>Explanation :</u>
-These functions invert each letter in a string to its opposite case.
+<u>Explanation :</u>  
+These functions invert each letter in a string to its opposite case.  
 `aB` to `Ab`.
 
 <u>Example of Usage :</u>
@@ -294,16 +294,16 @@ tHIS IS sENTEnCE NUMBER 3.
 ```
 
 ## Functionality #8
-`static int CountCapitalLetters(string source);`
-`int CountCapitalLetters();`
+`static int CountCapitalLetters(string source);`  
+`int CountCapitalLetters();`  
 
-<u>Inputs :</u>
+<u>Inputs :</u>  
 `string source` : the string we want to work with.
  
-<u>Outputs :</u>
+<u>Outputs :</u>  
 `int` : the number of upper case letters.
 
-<u>Explanation :</u>
+<u>Explanation :</u>  
 These functions count the number of upper case letter in a string.
 
 <u>Example of Usage :</u>
@@ -320,16 +320,16 @@ cout << clsString::CountCapitalLetters("This is SenteNce number 2.") << "\n";
 ```
 
 ## Functionality #9
-`static int CountLowerLetters(string source);`
-`int CountLowerLetters();`
+`static int CountLowerLetters(string source);`  
+`int CountLowerLetters();`  
 
-<u>Inputs :</u>
+<u>Inputs :</u>  
 `string source` : the string we want to work with.
  
-<u>Outputs :</u>
+<u>Outputs :</u>  
 `int` : the number of lower case letters.
 
-<u>Explanation :</u>
+<u>Explanation :</u>  
 These functions count the number of upper case letter in a string.
 
 <u>Example of Usage :</u>
@@ -346,17 +346,17 @@ cout << clsString::CountLowerLetters("This is SenteNce number 2.") << "\n";
 ```
 
 ## Functionality #10
-`static int CountLetters(string source, enLetterType letter_type = enLetterType::All);`
-`int CountLetters(enLetterType letter_type = enLetterType::All);`
+`static int CountLetters(string source, enLetterType letter_type = enLetterType::All);`  
+`int CountLetters(enLetterType letter_type = enLetterType::All);`  
 
-<u>Inputs :</u>
-`string source` : the string we want to work on.
+<u>Inputs :</u>  
+`string source` : the string we want to work on. 
 `enLetterType letter_type = enLetterType::All` : the kind of conversion the functions should do. It is `All` by default. Check the [Enum Section](# Enums).
  
-<u>Outputs :</u>
+<u>Outputs :</u>  
 `int` : the number of letters in the string of the specified kind.
 
-<u>Explanation :</u>
+<u>Explanation :</u>  
 These functions count the number of letters or `upper/lower` letters in the string.
 
 <u>Example of Usage :</u>
@@ -378,18 +378,18 @@ Sentence 4 : 26
 ```
 
 ## Functionality #11
-`static int CountLetterInString(string source, char c, bool match_case = true);`
+`static int CountLetterInString(string source, char c, bool match_case = true);`  
 `int CountLetterInString(char c, bool match_case = true);`
 
-<u>Inputs :</u>
-`string source` : the string we want to work on.
-`char c` : the char we want to count.
-`bool match_case = true` : match case or don't match case.
+<u>Inputs :</u>  
+`string source` : the string we want to work on.  
+`char c` : the char we want to count.  
+`bool match_case = true` : match case or don't match case.  
  
-<u>Outputs :</u>
+<u>Outputs :</u>  
 `int` : the number of occurrence of that char.
 
-<u>Explanation :</u>
+<u>Explanation :</u>  
 These functions count the occurrence of a specific char in a string.
 
 <u>Example of Usage :</u>
@@ -408,13 +408,13 @@ cout << clsString::CountLetterInString(_test_string_1.getValue() , 'n', true) <<
 ## Functionality #12
 `static bool isVowel(char c);`
 
-<u>Inputs :</u>
+<u>Inputs :</u>  
 `char c` : the char we want to work on.
  
-<u>Outputs :</u>
+<u>Outputs :</u>  
 `bool` : vowel , or not vowel.
 
-<u>Explanation :</u>
+<u>Explanation :</u>  
 This function checks whether a char is vowel or not. 
 
 <u>Example of Usage :</u>
@@ -432,16 +432,16 @@ cout << clsString::isVowel(_test_char_2) << "\n";
 ```
 
 ## Functionality #13
-`static int CountVowels(string source);`
+`static int CountVowels(string source);`  
 `int CountVowels();`
 
-<u>Inputs :</u>
+<u>Inputs :</u>  
 `strint source` : the string we want to work on.
  
-<u>Outputs :</u>
+<u>Outputs :</u>  
 `int` : number of vowel letters in the string.
 
-<u>Explanation :</u>
+<u>Explanation :</u>  
 These functions count the number of vowel letters in a string.
 
 <u>Example of Usage :</u>
@@ -458,16 +458,16 @@ cout << clsString::CountVowels(_test_string_1.getValue()) << "\n";
 ```
 
 ## Functionality #14
-`static vector<char> GetVowels(string source);`
+`static vector<char> GetVowels(string source);`  
 `vector<char> GetVowels();`
 
-<u>Inputs :</u>
-`string source` : the string we want to work on.
+<u>Inputs :</u>  
+`string source` : the string we want to work on.  
 
-<u>Outputs :</u>
+<u>Outputs :</u>  
 `vector<char>` : the vowel letters found in the string.
 
-<u>Explanation :</u>
+<u>Explanation :</u>  
 These functions return the vowel letters in a string.
 
 <u>Example of Usage :</u>
@@ -501,19 +501,19 @@ void PrintVector(vector<char> _vec) {
 ```
 
 ## Functionality #15
-`static int CountWords(string source, string word_spliter);`
+`static int CountWords(string source, string word_spliter);`  
 `int CountWords(string word_spliter);`
 
-<u>Inputs :</u>
-`string source` : the string we want to work on.
-`string word_spliter` : for example
-- `word1 word2`, the splitter here is ` `, which is the space.
+<u>Inputs :</u>  
+`string source` : the string we want to work on.  
+`string word_spliter` : for example  
+- `word1 word2`, the splitter here is ` `, which is the space.  
 - `word1#word2`, the splitter here is `#`.
  
-<u>Outputs :</u>
+<u>Outputs :</u>  
 `int` : the number of words in the string.
 
-<u>Explanation :</u>
+<u>Explanation :</u>  
 These functions return the number of words in a string depending on s specified splitter.
 
 <u>Example of Usage :</u>
@@ -530,20 +530,20 @@ cout << clsString::CountWords("word1 word2 word3", " ") << "\n";
 ```
 
 ## Functionality #16
-`static vector<string> Split(string source, string delimiter);`
-`vector<string> Split(string delimiter);`
+`static vector<string> Split(string source, string delimiter);`  
+`vector<string> Split(string delimiter);`  
 
-<u>Inputs :</u>
-`string source` : this is the string we want to manipulate.
-`string delimiter` : this is the separator that separates the words, it may be a space , `#` or anything. 
+<u>Inputs :</u>  
+`string source` : this is the string we want to manipulate.  
+`string delimiter` : this is the separator that separates the words, it may be a space , `#` or anything.   
  
-<u>Outputs :</u>
+<u>Outputs :</u>  
 `vector<string>` : the words.
 
-<u>Explanation :</u>
-These functions return the words in a string depending on a specified splitter.
+<u>Explanation :</u>  
+These functions return the words in a string depending on a specified splitter.  
 
-<u>Example of Usage :</u>
+<u>Example of Usage :</u>  
 ```cpp
 vector<string> _test_vector_1;
 vector<string> _test_vector_2;
