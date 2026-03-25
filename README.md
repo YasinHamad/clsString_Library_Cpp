@@ -11,7 +11,7 @@ Feel free to check my notes/projects about this course [Course 10](https://githu
 - [Brief Description](#Brief-Description)
 - [Purpose](#Purpose)
 - [Constructors](#Constructors)
-- [Getters, Setters, and Properties](#Getters,-Setters,-and-Properties)
+- [Getters, Setters, and Properties](#Getters-Setters-and-Properties)
 - [Enums](#Enums)
 - [Functionalities](#Functionalities)
 
