@@ -573,237 +573,237 @@ void PrintVectorOfStrings(vector<string> _vec) {
 }
 ```
 
-## Functionality #17
-`static string TrimLeft(string source);`
+## Functionality #17  
+`static string TrimLeft(string source);`  
 `void TrimLeft();`
 
-<u>Inputs :</u>
-`string source` : the string we want to work on.
- 
-<u>Outputs :</u>
-`string` : the new edited string.
-
-<u>Explanation :</u>
-These functions trim the spaces on the left of a string.
-
-<u>Example of Usage :</u>
-```cpp
-clsString _test_string_1("        This is Sentence number 1.");
-string _test_stirng_2 = "         This is Sentence number 2.";
-
-cout << "Sentence 1 before : {" << _test_string_1.getValue() << "}\n";
-cout << "Sentence 2 before : {" << _test_stirng_2 << "}\n";
-
-_test_string_1.TrimLeft();
-
-cout << "\n";
-cout << "Sentence 1 after : {" << _test_string_1.getValue() << "}\n";
-cout << "Sentence 2 after : {" << clsString::TrimLeft(_test_stirng_2) << "}\n";
-```
-
-```output
-Sentence 1 before : {        This is Sentence number 1.}
-Sentence 2 before : {         This is Sentence number 2.}
-
-Sentence 1 after : {This is Sentence number 1.}
-Sentence 2 after : {This is Sentence number 2.}
-```
-
-## Functionality #18
-`static string TrimRight(string source);`
-`void TrimRight();`
-
-<u>Inputs :</u>
-`string source` : the string we want to work on.
- 
-<u>Outputs :</u>
-`string` : the new edited string.
-
-<u>Explanation :</u>
-These functions trim the spaces on the right of a string.
-
-<u>Example of Usage :</u>
-```cpp
-clsString _test_string_1("This is Sentence number 1.  ");
-string _test_stirng_2 = "This is Sentence number 2.    ";
-
-cout << "Sentence 1 before : {" << _test_string_1.getValue() << "}\n";
-cout << "Sentence 2 before : {" << _test_stirng_2 << "}\n";
-
-_test_string_1.TrimRight();
-
-cout << "\n";
-cout << "Sentence 1 after : {" << _test_string_1.getValue() << "}\n";
-cout << "Sentence 2 after : {" << clsString::TrimRight(_test_stirng_2) << "}\n";
-```
-
-```output
-Sentence 1 before : {This is Sentence number 1.  }
-Sentence 2 before : {This is Sentence number 2.    }
-
-Sentence 1 after : {This is Sentence number 1.}
-Sentence 2 after : {This is Sentence number 2.}
-```
-
-## Functionality #19
-`static string Trim(string source);`
-`void Trim();`
-
-<u>Inputs :</u>
-`string source` : the string we want to work on.
- 
-<u>Outputs :</u>
-`string` : the new edited string.
-
-<u>Explanation :</u>
-These functions trim the spaces on the left and on the right of a string.
-
-<u>Example of Usage :</u>
-```cpp
-clsString _test_string_1("    This is Sentence number 1.  ");
-string _test_stirng_2 = "     This is Sentence number 2.    ";
-
-cout << "Sentence 1 before : {" << _test_string_1.getValue() << "}\n";
-cout << "Sentence 2 before : {" << _test_stirng_2 << "}\n";
-
-_test_string_1.Trim();
-
-cout << "\n";
-cout << "Sentence 1 after : {" << _test_string_1.getValue() << "}\n";
-cout << "Sentence 2 after : {" << clsString::Trim(_test_stirng_2) << "}\n";
-```
-
-```output
-Sentence 1 before : {    This is Sentence number 1.  }
-Sentence 2 before : {     This is Sentence number 2.    }
-
-Sentence 1 after : {This is Sentence number 1.}
-Sentence 2 after : {This is Sentence number 2.}
-```
-
-## Functionality #20
-`static string JoinString(vector<string> strings, string separator);`
-`static string JoinString(string* strings, int size, string separator);`
-
-<u>Inputs :</u>
-`vector<string> strings` or `string* strings` : the words/strings we want to join together.
-`int size` : the size of the array.
-`string separator` : this is the separator that should separate the words, it may be a space , `#` or anything. 
- 
-<u>Outputs :</u>
-`string` : the joined string.
-
-<u>Explanation :</u>
-These functions take a separated words and join them with a specified separator.
-
-<u>Example of Usage :</u>
-```cpp
-vector<string> _test_vector_1 = { "word1", "word2", "word3" };
-string _test_array_1[] = {"word1", "word2", "word3", "word4"};
-
-cout << clsString::JoinString(_test_vector_1, " ") << "\n";
-cout << clsString::JoinString(_test_array_1, 4,  "#|#") << "\n";
-```
-
-```output
-word1 word2 word3
-word1#|#word2#|#word3#|#word4
-```
-
-## Functionality #21
-`static string ReversStringWords(string source, string separator);`
-`void ReversStringWords(string separator);`
-
-<u>Inputs :</u>
-`string source` : the string we want to word with.
-`string separator` : this is the separator that separates the words, it may be a space , `#` or anything. 
-
-<u>Outputs :</u>
-`string` : the reversed string.
-
-<u>Explanation :</u>
-These functions reverse the words of a string.
-For example "this is a sentence" => "sentence a is this".
-
-<u>Example of Usage :</u>
-```cpp
-clsString _test_string_1("This is Sentence number 1.");
-string _test_stirng_2 = "This/is/Sentence/number/2./";
-
-cout << "Sentence 1 before : {" << _test_string_1.getValue() << "}\n";
-cout << "Sentence 2 before : {" << _test_stirng_2 << "}\n";
-
-_test_string_1.ReversStringWords(" ");
-
-cout << "\n";
-cout << "Sentence 1 after : {" << _test_string_1.getValue() << "}\n";
-cout << "Sentence 2 after : {" << clsString::ReversStringWords(_test_stirng_2, "/") << "}\n";
-```
-
-```output
-Sentence 1 before : {This is Sentence number 1.}
-Sentence 2 before : {This/is/Sentence/number/2./}
-
-Sentence 1 after : {1. number Sentence is This}
-Sentence 2 after : {2./number/Sentence/is/This}
-```
-
-## Functionality #22
-`static string ReplaceWordInString(string source, string old_word, string new_word);`
-`void ReplaceWordInString(string old_word, string new_word);`
-
-<u>Inputs :</u>
-`string source` : the string we want to work on.
-`string old_word` : the word we want to replace.
-`string new_word` : the new word we want to put.
- 
-<u>Outputs :</u>
-`string` : the new edited string.
-
-<u>Explanation :</u>
-These functions replaces a specific word in a string with a specific new word.
-
-<u>Example of Usage :</u>
-```cpp
-clsString _test_string_1("this is the oldWord that we want to replace.");
-string _test_stirng_2 = "replace this with that";
-
-_test_string_1.ReplaceWordInString("oldWord", "newWord");
-
-cout << "{" << _test_string_1.getValue() << "}\n";
-cout << "{" << clsString::ReplaceWordInString(_test_stirng_2, "this", "that") << "}\n";
-```
-
-```output
-{this is the newWord that we want to replace.}
-{replace that with that}
-```
-
-## Functionality #23
-`static string RemovePunctuations(string source);`
-`void RemovePunctuations();`
-
-<u>Inputs :</u>
-`string source` : this is the string we want to manipulate.
- 
-<u>Outputs :</u>
-`string` : the new manipulated string.
-
-<u>Explanation :</u>
-These functions remove any punctuation char from the string.
-
-<u>Example of Usage :</u>
-```cpp
-clsString _test_string_1("These are punctuations : [`!?:;.,{}], and there are more");
-string _test_stirng_2 = "These are punctuations : [`!?:;.,{}], and there are more";
-
-_test_string_1.RemovePunctuations();
-
-cout << "{" << _test_string_1.getValue() << "}\n";
-cout << "{" << clsString::RemovePunctuations(_test_stirng_2) << "}\n";
-```
-
-```output
-{These are punctuations   and there are more}
-{These are punctuations   and there are more}
-```
+<u>Inputs :</u>  
+`string source` : the string we want to work on.  
+   
+<u>Outputs :</u>  
+`string` : the new edited string.  
+  
+<u>Explanation :</u>  
+These functions trim the spaces on the left of a string.  
+  
+<u>Example of Usage :</u>  
+```cpp  
+clsString _test_string_1("        This is Sentence number 1.");  
+string _test_stirng_2 = "         This is Sentence number 2.";  
+  
+cout << "Sentence 1 before : {" << _test_string_1.getValue() << "}\n";  
+cout << "Sentence 2 before : {" << _test_stirng_2 << "}\n";  
+  
+_test_string_1.TrimLeft();  
+  
+cout << "\n";  
+cout << "Sentence 1 after : {" << _test_string_1.getValue() << "}\n";  
+cout << "Sentence 2 after : {" << clsString::TrimLeft(_test_stirng_2) << "}\n";  
+```  
+  
+```output  
+Sentence 1 before : {        This is Sentence number 1.}  
+Sentence 2 before : {         This is Sentence number 2.}  
+  
+Sentence 1 after : {This is Sentence number 1.}  
+Sentence 2 after : {This is Sentence number 2.}  
+```  
+  
+## Functionality #18  
+`static string TrimRight(string source);`  
+`void TrimRight();`  
+  
+<u>Inputs :</u>  
+`string source` : the string we want to work on.  
+   
+<u>Outputs :</u>  
+`string` : the new edited string.  
+  
+<u>Explanation :</u>  
+These functions trim the spaces on the right of a string.  
+  
+<u>Example of Usage :</u>  
+```cpp  
+clsString _test_string_1("This is Sentence number 1.  ");  
+string _test_stirng_2 = "This is Sentence number 2.    ";  
+  
+cout << "Sentence 1 before : {" << _test_string_1.getValue() << "}\n";  
+cout << "Sentence 2 before : {" << _test_stirng_2 << "}\n";  
+  
+_test_string_1.TrimRight();  
+  
+cout << "\n";  
+cout << "Sentence 1 after : {" << _test_string_1.getValue() << "}\n";  
+cout << "Sentence 2 after : {" << clsString::TrimRight(_test_stirng_2) << "}\n";  
+```  
+  
+```output  
+Sentence 1 before : {This is Sentence number 1.  }  
+Sentence 2 before : {This is Sentence number 2.    }  
+  
+Sentence 1 after : {This is Sentence number 1.}  
+Sentence 2 after : {This is Sentence number 2.}  
+```  
+  
+## Functionality #19  
+`static string Trim(string source);`  
+`void Trim();`  
+  
+<u>Inputs :</u>  
+`string source` : the string we want to work on.  
+   
+<u>Outputs :</u>  
+`string` : the new edited string.  
+  
+<u>Explanation :</u>  
+These functions trim the spaces on the left and on the right of a string.  
+  
+<u>Example of Usage :</u>  
+```cpp  
+clsString _test_string_1("    This is Sentence number 1.  ");  
+string _test_stirng_2 = "     This is Sentence number 2.    ";  
+  
+cout << "Sentence 1 before : {" << _test_string_1.getValue() << "}\n";  
+cout << "Sentence 2 before : {" << _test_stirng_2 << "}\n";  
+  
+_test_string_1.Trim();  
+  
+cout << "\n";  
+cout << "Sentence 1 after : {" << _test_string_1.getValue() << "}\n";  
+cout << "Sentence 2 after : {" << clsString::Trim(_test_stirng_2) << "}\n";  
+```  
+  
+```output  
+Sentence 1 before : {    This is Sentence number 1.  }  
+Sentence 2 before : {     This is Sentence number 2.    }  
+  
+Sentence 1 after : {This is Sentence number 1.}  
+Sentence 2 after : {This is Sentence number 2.}  
+```  
+  
+## Functionality #20  
+`static string JoinString(vector<string> strings, string separator);`  
+`static string JoinString(string* strings, int size, string separator);`  
+  
+<u>Inputs :</u>  
+`vector<string> strings` or `string* strings` : the words/strings we want to join together.  
+`int size` : the size of the array.  
+`string separator` : this is the separator that should separate the words, it may be a space , `#` or anything.   
+   
+<u>Outputs :</u>  
+`string` : the joined string.  
+  
+<u>Explanation :</u>  
+These functions take a separated words and join them with a specified separator.  
+  
+<u>Example of Usage :</u>  
+```cpp  
+vector<string> _test_vector_1 = { "word1", "word2", "word3" };  
+string _test_array_1[] = {"word1", "word2", "word3", "word4"};  
+  
+cout << clsString::JoinString(_test_vector_1, " ") << "\n";  
+cout << clsString::JoinString(_test_array_1, 4,  "#|#") << "\n";  
+```  
+  
+```output  
+word1 word2 word3  
+word1#|#word2#|#word3#|#word4  
+```  
+  
+## Functionality #21  
+`static string ReversStringWords(string source, string separator);`  
+`void ReversStringWords(string separator);`  
+  
+<u>Inputs :</u>  
+`string source` : the string we want to word with.  
+`string separator` : this is the separator that separates the words, it may be a space , `#` or anything.   
+  
+<u>Outputs :</u>  
+`string` : the reversed string.  
+  
+<u>Explanation :</u>  
+These functions reverse the words of a string.  
+For example "this is a sentence" => "sentence a is this".  
+  
+<u>Example of Usage :</u>  
+```cpp  
+clsString _test_string_1("This is Sentence number 1.");  
+string _test_stirng_2 = "This/is/Sentence/number/2./";  
+  
+cout << "Sentence 1 before : {" << _test_string_1.getValue() << "}\n";  
+cout << "Sentence 2 before : {" << _test_stirng_2 << "}\n";  
+  
+_test_string_1.ReversStringWords(" ");  
+  
+cout << "\n";  
+cout << "Sentence 1 after : {" << _test_string_1.getValue() << "}\n";  
+cout << "Sentence 2 after : {" << clsString::ReversStringWords(_test_stirng_2, "/") << "}\n";  
+```  
+  
+```output  
+Sentence 1 before : {This is Sentence number 1.}  
+Sentence 2 before : {This/is/Sentence/number/2./}  
+  
+Sentence 1 after : {1. number Sentence is This}  
+Sentence 2 after : {2./number/Sentence/is/This}  
+```  
+  
+## Functionality #22  
+`static string ReplaceWordInString(string source, string old_word, string new_word);`  
+`void ReplaceWordInString(string old_word, string new_word);`  
+  
+<u>Inputs :</u>  
+`string source` : the string we want to work on.  
+`string old_word` : the word we want to replace.  
+`string new_word` : the new word we want to put.  
+   
+<u>Outputs :</u>  
+`string` : the new edited string.  
+  
+<u>Explanation :</u>  
+These functions replaces a specific word in a string with a specific new word.  
+  
+<u>Example of Usage :</u>  
+```cpp  
+clsString _test_string_1("this is the oldWord that we want to replace.");  
+string _test_stirng_2 = "replace this with that";  
+  
+_test_string_1.ReplaceWordInString("oldWord", "newWord");  
+  
+cout << "{" << _test_string_1.getValue() << "}\n";  
+cout << "{" << clsString::ReplaceWordInString(_test_stirng_2, "this", "that") << "}\n";  
+```  
+  
+```output  
+{this is the newWord that we want to replace.}  
+{replace that with that}  
+```  
+  
+## Functionality #23  
+`static string RemovePunctuations(string source);`  
+`void RemovePunctuations();`  
+  
+<u>Inputs :</u>  
+`string source` : this is the string we want to manipulate.  
+   
+<u>Outputs :</u>  
+`string` : the new manipulated string.  
+  
+<u>Explanation :</u>  
+These functions remove any punctuation char from the string.  
+  
+<u>Example of Usage :</u>  
+```cpp  
+clsString _test_string_1("These are punctuations : [`!?:;.,{}], and there are more");  
+string _test_stirng_2 = "These are punctuations : [`!?:;.,{}], and there are more";  
+  
+_test_string_1.RemovePunctuations();  
+  
+cout << "{" << _test_string_1.getValue() << "}\n";  
+cout << "{" << clsString::RemovePunctuations(_test_stirng_2) << "}\n";  
+```  
+  
+```output      
+{These are punctuations   and there are more}    
+{These are punctuations   and there are more}    
+```    
