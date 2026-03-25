@@ -50,6 +50,7 @@ enum enLetterType { LowerLetter, CapitalLetter, All };
 # Functionalities
 ## Functionality #1
 `static vector<char> FirstLetterOfEachWord(string source);`
+
 `vector<char> FirstLetterOfEachWord();`
 
 <u>Inputs :</u>
