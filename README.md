@@ -351,7 +351,7 @@ cout << clsString::CountLowerLetters("This is SenteNce number 2.") << "\n";
 
 <u>Inputs :</u>  
 `string source` : the string we want to work on. 
-`enLetterType letter_type = enLetterType::All` : the kind of conversion the functions should do. It is `All` by default. Check the [Enum Section](# Enums).
+`enLetterType letter_type = enLetterType::All` : the kind of conversion the functions should do. It is `All` by default. Check the [Enum Section](#Enums).
  
 <u>Outputs :</u>  
 `int` : the number of letters in the string of the specified kind.
